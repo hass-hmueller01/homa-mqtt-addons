@@ -7,6 +7,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
+### Changed
+- Migrated CI builds to the Home Assistant BuildKit actions
+### Fixed
+- Normalize JSON-encoded add-on metadata before passing image names and version tags to BuildKit
+
+## [1.0.2] - 2026-12-10
+### Fixed
+- Log json_mqtt.py failures instead of exiting before reporting the exit code
 
 ## [1.0.1] - 2026-04-19
 ### Changed
